@@ -4,25 +4,24 @@
 
 # YildizTV
 
-TV-App für Android TV, Fire TV und Android-Geräte. Senderlisten laden, Sender in der Kachelansicht auswählen und mit der Fernbedienung einfach durchschalten. Es gibt eine eigene Version pro Sprache.
+TV-App für Android TV, Fire TV und Android-Geräte. Senderlisten laden, Sender in der Kachelansicht auswählen und mit der Fernbedienung einfach durchschalten. Eine App für alle Sprachen: Deutsch, English, Türkçe und Русский.
 
 ## Download
 
-| Version | Sprache | APK |
-|---|---|---|
-| **YildizDETV** | Deutsch | [⬇ YildizDETV.apk](https://github.com/oemer0881/yildiztv/releases/latest/download/YildizDETV.apk) |
-| **YildizENTV** | English | [⬇ YildizENTV.apk](https://github.com/oemer0881/yildiztv/releases/latest/download/YildizENTV.apk) |
-| **YildizTRTV** | Türkçe | [⬇ YildizTRTV.apk](https://github.com/oemer0881/yildiztv/releases/latest/download/YildizTRTV.apk) |
-| **YildizRUTV** | Русский | [⬇ YildizRUTV.apk](https://github.com/oemer0881/yildiztv/releases/latest/download/YildizRUTV.apk) |
+| Datei | Sprachen |
+|---|---|
+| **[⬇ YildizTV.apk](https://github.com/oemer0881/yildiztv/releases/latest/download/YildizTV.apk)** | Deutsch, English, Türkçe, Русский |
 
-Aktuelle Version: **2.0**. Alle Versionen findest du unter [Releases](https://github.com/oemer0881/yildiztv/releases). Jede neue Version bekommt einen eigenen Eintrag, ältere bleiben erhalten.
+Es gibt nur noch **eine** App. Die Sprache stellst du in der App über das Globus-Symbol ein.
+
+Aktuelle Version: **2.1**. Alle Versionen findest du unter [Releases](https://github.com/oemer0881/yildiztv/releases). Jede neue Version bekommt einen eigenen Eintrag, ältere bleiben erhalten.
 
 ### Installation auf dem Fernseher
 1. APK auf einen USB-Stick kopieren oder mit der App *Downloader* über den Link oben laden.
 2. Installation aus unbekannten Quellen erlauben.
 3. APK öffnen und installieren.
 
-Die Versionen lassen sich gleichzeitig installieren. Neue Versionen meldet die App selbst, sie lassen sich direkt in der App laden und über die alte installieren.
+Neue Versionen meldet die App selbst, sie lassen sich direkt in der App laden und über die alte installieren. Wer noch eine alte Einzelversion (YildizDETV, ENTV, TRTV, RUTV) hat, bekommt in der App einen Hinweis und kann sie entfernen.
 
 ## Funktionen
 - Kachelansicht mit Senderlogos und Kanalnummern
@@ -34,6 +33,8 @@ Die Versionen lassen sich gleichzeitig installieren. Neue Versionen meldet die A
 - Vollbild mit schnellem Umschalten
 - Mehrere Senderlisten gleichzeitig, eigene M3U-Listen einstellbar
 - Programmanzeige (Jetzt/Danach), wenn Programmdaten vorhanden sind
+- Sprachwechsel in der App (Deutsch, English, Türkçe, Русский)
+- Länder als Ordner in der Seitenleiste
 - Intro-Animation beim ersten Start
 - Update-Hinweis in der App
 
@@ -51,7 +52,7 @@ Die Versionen lassen sich gleichzeitig installieren. Neue Versionen meldet die A
 | Zurück | App beenden | Zurück zur Liste |
 
 ## Senderlisten
-Standardmäßig lädt jede Version die öffentlichen Listen des jeweiligen Landes von [iptv-org](https://github.com/iptv-org/iptv). Unter **Senderlisten** kannst du eigene M3U-URLs eintragen.
+Standardmäßig lädt die App die öffentlichen Listen für Deutschland, Österreich, die Schweiz, Russland und die Türkei von [iptv-org](https://github.com/iptv-org/iptv). Unter **Senderlisten** kannst du eigene M3U-URLs eintragen.
 
 Die App liefert selbst keine Sender mit. Für Inhalte, die du über eigene Listen abrufst, bist du selbst verantwortlich.
 

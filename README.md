@@ -14,7 +14,7 @@ TV-App für Android TV, Fire TV und Android-Geräte. Senderlisten laden, Sender 
 
 Es gibt nur noch **eine** App. Die Sprache stellst du in der App über das Globus-Symbol ein.
 
-Aktuelle Version: **2.1**. Alle Versionen findest du unter [Releases](https://github.com/oemer0881/yildiztv/releases). Jede neue Version bekommt einen eigenen Eintrag, ältere bleiben erhalten.
+Aktuelle Version: **2.2**. Alle Versionen findest du unter [Releases](https://github.com/oemer0881/yildiztv/releases). Jede neue Version bekommt einen eigenen Eintrag, ältere bleiben erhalten.
 
 ### Installation auf dem Fernseher
 1. APK auf einen USB-Stick kopieren oder mit der App *Downloader* über den Link oben laden.
@@ -52,7 +52,7 @@ Neue Versionen meldet die App selbst, sie lassen sich direkt in der App laden un
 | Zurück | App beenden | Zurück zur Liste |
 
 ## Senderlisten
-Standardmäßig lädt die App die öffentlichen Listen für Deutschland, Österreich, die Schweiz, Russland und die Türkei von [iptv-org](https://github.com/iptv-org/iptv). Unter **Senderlisten** kannst du eigene M3U-URLs eintragen.
+Standardmäßig lädt die App die öffentlichen Listen für die Türkei, Russland und Deutschland von [iptv-org](https://github.com/iptv-org/iptv). Unter **Senderlisten** kannst du eigene M3U-URLs eintragen.
 
 Die App liefert selbst keine Sender mit. Für Inhalte, die du über eigene Listen abrufst, bist du selbst verantwortlich.
 

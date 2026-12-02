@@ -14,7 +14,7 @@ TV-App für Android TV, Fire TV und Android-Geräte. Senderlisten laden, Sender 
 
 Es gibt nur noch **eine** App. Die Sprache stellst du in der App über das Globus-Symbol ein.
 
-Aktuelle Version: **2.2**. Alle Versionen findest du unter [Releases](https://github.com/oemer0881/yildiztv/releases). Jede neue Version bekommt einen eigenen Eintrag, ältere bleiben erhalten.
+Aktuelle Version: **2.3**. Alle Versionen findest du unter [Releases](https://github.com/oemer0881/yildiztv/releases). Jede neue Version bekommt einen eigenen Eintrag, ältere bleiben erhalten.
 
 ### Installation auf dem Fernseher
 1. APK auf einen USB-Stick kopieren oder mit der App *Downloader* über den Link oben laden.

@@ -14,14 +14,12 @@
 </p>
 
 <p align="center">
-  <img alt="Türkei" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Foemer0881%2Fyildiztv%2Flists%2Fstats.json&query=%24.lists.tr.ok&label=%F0%9F%87%B9%F0%9F%87%B7%20T%C3%BCrkei&suffix=%20Sender&color=E30A17&labelColor=0B0E17&style=flat-square">
-  <img alt="Russland" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Foemer0881%2Fyildiztv%2Flists%2Fstats.json&query=%24.lists.ru.ok&label=%F0%9F%87%B7%F0%9F%87%BA%20Russland&suffix=%20Sender&color=0039A6&labelColor=0B0E17&style=flat-square">
-  <img alt="Deutschland" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Foemer0881%2Fyildiztv%2Flists%2Fstats.json&query=%24.lists.de.ok&label=%F0%9F%87%A9%F0%9F%87%AA%20Deutschland&suffix=%20Sender&color=DD0000&labelColor=0B0E17&style=flat-square">
+  <img alt="Türkei" src="https://img.shields.io/badge/T%C3%BCrkei-131%20Sender-E30A17?style=flat-square&labelColor=0B0E17">
+  <img alt="Russland" src="https://img.shields.io/badge/Russland-377%20Sender-0039A6?style=flat-square&labelColor=0B0E17">
+  <img alt="Deutschland" src="https://img.shields.io/badge/Deutschland-251%20Sender-DD0000?style=flat-square&labelColor=0B0E17">
 </p>
 
-<table>
-<tr>
-<td valign="top" width="58%">
+<a href="https://paypal.me/oemer0881"><img align="right" src="assets/donate.svg" alt="YildizTV unterstützen über PayPal" width="400"></a>
 
 # YildizTV
 
@@ -31,14 +29,7 @@ Eine App, vier Sprachen, Fokus auf **türkische, russische und deutsche** Sender
 
 **Neu hier?** Lade die APK, installiere sie und starte. Mehr dazu unter [Installation](#installation).
 
-</td>
-<td valign="top" width="42%" align="center">
-
-<a href="https://paypal.me/oemer0881"><img src="assets/donate.svg" alt="YildizTV unterstützen über PayPal" width="100%"></a>
-
-</td>
-</tr>
-</table>
+<br clear="right">
 
 <p align="center">
   <img src="assets/schema.svg" alt="Aufbau der Oberfläche" width="100%">

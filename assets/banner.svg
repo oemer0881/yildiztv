@@ -89,7 +89,7 @@
 <circle cx="363" cy="88" r="2" fill="#FFD866"><animate attributeName="opacity" values="0.1;1;0.1" dur="2.4s" begin="2.3s" repeatCount="indefinite"/></circle>
 
   <g opacity="0"><line x1="0" y1="0" x2="-160" y2="-60" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
-    <animateTransform attributeName="transform" type="translate" values="1100,40;300,300" dur="2.2s" begin="1s;9s;17s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="translate" values="1250,18;1000,92" dur="2.2s" begin="1s;9s;17s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="0;1;0" dur="2.2s" begin="1s;9s;17s" repeatCount="indefinite"/></g>
   <circle cx="230" cy="180" r="170" fill="url(#glow)"><animate attributeName="r" values="150;190;150" dur="4s" repeatCount="indefinite"/></circle>
   <g transform="translate(230 180)"><g>

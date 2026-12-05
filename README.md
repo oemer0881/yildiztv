@@ -19,9 +19,26 @@
   <img alt="Deutschland" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Foemer0881%2Fyildiztv%2Flists%2Fstats.json&query=%24.lists.de.ok&label=%F0%9F%87%A9%F0%9F%87%AA%20Deutschland&suffix=%20Sender&color=DD0000&labelColor=0B0E17&style=flat-square">
 </p>
 
+<table>
+<tr>
+<td valign="top" width="58%">
+
 # YildizTV
 
-Eine TV-App für **Android TV, Fire TV und Android-Geräte**: Sender in großen Kacheln, alles mit der Fernbedienung erreichbar, auf Wunsch mit Live-Vorschau. Eine App, vier Sprachen, Fokus auf **türkische, russische und deutsche** Sender.
+Eine TV-App für **Android TV, Fire TV und Android-Geräte**: Sender in großen Kacheln, alles mit der Fernbedienung erreichbar, auf Wunsch mit Live-Vorschau.
+
+Eine App, vier Sprachen, Fokus auf **türkische, russische und deutsche** Sender. Die Listen werden täglich geprüft, sodass nur Sender drin sind, die laufen.
+
+**Neu hier?** Lade die APK, installiere sie und starte. Mehr dazu unter [Installation](#installation).
+
+</td>
+<td valign="top" width="42%" align="center">
+
+<a href="https://paypal.me/oemer0881"><img src="assets/donate.svg" alt="YildizTV unterstützen über PayPal" width="100%"></a>
+
+</td>
+</tr>
+</table>
 
 <p align="center">
   <img src="assets/schema.svg" alt="Aufbau der Oberfläche" width="100%">
@@ -78,14 +95,6 @@ Eigene Listen trägst du unter **Senderlisten** ein, entweder als M3U-Link oder 
 **Kann ich die Sprache wechseln?** Ja, über das Globus-Symbol in der Kopfzeile.
 
 **Muss ich etwas bezahlen?** Nein.
-
-## Unterstützen
-
-YildizTV ist kostenlos. Wenn dir die App gefällt, freue ich mich über eine kleine Spende, ganz freiwillig:
-
-<p align="center">
-  <a href="https://paypal.me/oemer0881"><img alt="Spenden über PayPal" src="https://img.shields.io/badge/%E2%99%A5%20Spenden-PayPal-0070BA?style=for-the-badge&labelColor=0B0E17"></a>
-</p>
 
 ## Hinweis
 

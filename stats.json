@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-05T12:10:42Z",
+ "lists": {
+  "tr": {
+   "total": 184,
+   "ok": 118,
+   "geo": 13,
+   "dead": 53
+  },
+  "ru": {
+   "total": 522,
+   "ok": 251,
+   "geo": 126,
+   "dead": 145
+  },
+  "de": {
+   "total": 286,
+   "ok": 212,
+   "geo": 39,
+   "dead": 35
+  },
+  "movies": {
+   "total": 739,
+   "ok": 504,
+   "geo": 97,
+   "dead": 138
+  },
+  "series": {
+   "total": 469,
+   "ok": 397,
+   "geo": 24,
+   "dead": 48
+  }
+ }
+}

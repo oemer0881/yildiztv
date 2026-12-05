@@ -48,7 +48,7 @@ Eine TV-App für **Android TV, Fire TV und Android-Geräte**: Sender in großen 
 2. Installation aus unbekannten Quellen erlauben.
 3. APK öffnen und installieren. Beim ersten Start läuft die Intro-Animation.
 
-Aktuelle Version: **2.4**. Alle Versionen stehen unter [Releases](https://github.com/oemer0881/yildiztv/releases), ältere bleiben erhalten. Die App meldet neue Versionen selbst.
+Aktuelle Version: **2.5**. Alle Versionen stehen unter [Releases](https://github.com/oemer0881/yildiztv/releases), ältere bleiben erhalten. Die App meldet neue Versionen selbst.
 
 > Hast du noch eine der alten Einzelversionen (YildizDETV, ENTV, TRTV oder RUTV)? Die App erkennt sie und bietet an, sie zu entfernen. Alles steckt jetzt in einer App.
 
@@ -78,6 +78,14 @@ Eigene Listen trägst du unter **Senderlisten** ein, entweder als M3U-Link oder 
 **Kann ich die Sprache wechseln?** Ja, über das Globus-Symbol in der Kopfzeile.
 
 **Muss ich etwas bezahlen?** Nein.
+
+## Unterstützen
+
+YildizTV ist kostenlos. Wenn dir die App gefällt, freue ich mich über eine kleine Spende, ganz freiwillig:
+
+<p align="center">
+  <a href="https://paypal.me/oemer0881"><img alt="Spenden über PayPal" src="https://img.shields.io/badge/%E2%99%A5%20Spenden-PayPal-0070BA?style=for-the-badge&labelColor=0B0E17"></a>
+</p>
 
 ## Hinweis
 

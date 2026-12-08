@@ -96,7 +96,7 @@ Du hast eine Frage, einen Fehler gefunden oder wünschst dir einen Sender oder e
 | | |
 |---|---|
 | **Instagram** | [@54_oemer](https://instagram.com/54_oemer) |
-| **TikTok** | [@oemer0881](https://www.tiktok.com/@oemer0881) |
+| **TikTok** | [@yildiztv0881](https://www.tiktok.com/@yildiztv0881) |
 | **GitHub** | [Issue eröffnen](https://github.com/oemer0881/yildiztv/issues) |
 
 ## Hinweis

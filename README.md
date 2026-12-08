@@ -87,6 +87,16 @@ Eigene Listen trägst du unter **Senderlisten** ein, entweder als M3U-Link oder 
 
 **Muss ich etwas bezahlen?** Nein.
 
+## Fragen & Wünsche
+
+Du hast eine Frage, einen Fehler gefunden oder wünschst dir einen Sender oder eine Funktion? Schreib mir direkt:
+
+| | |
+|---|---|
+| **Instagram** | [@54_oemer](https://instagram.com/54_oemer) |
+| **TikTok** | [@oemer0881](https://www.tiktok.com/@oemer0881) |
+| **GitHub** | [Issue eröffnen](https://github.com/oemer0881/yildiztv/issues) |
+
 ## Hinweis
 
 Die App liefert selbst keine Sender mit. Für Inhalte, die du über eigene Listen oder Zugangsdaten abrufst, bist du selbst verantwortlich.

@@ -14,9 +14,9 @@
 </p>
 
 <p align="center">
-  <img alt="Türkei" src="https://img.shields.io/badge/T%C3%BCrkei-137%20Sender-E30A17?style=flat-square&labelColor=0B0E17">
-  <img alt="Russland" src="https://img.shields.io/badge/Russland-303%20Sender-0039A6?style=flat-square&labelColor=0B0E17">
-  <img alt="Deutschland" src="https://img.shields.io/badge/Deutschland-245%20Sender-DD0000?style=flat-square&labelColor=0B0E17">
+  <img alt="Türkei" src="https://img.shields.io/badge/T%C3%BCrkei-135%20Sender-E30A17?style=flat-square&labelColor=0B0E17">
+  <img alt="Russland" src="https://img.shields.io/badge/Russland-310%20Sender-0039A6?style=flat-square&labelColor=0B0E17">
+  <img alt="Deutschland" src="https://img.shields.io/badge/Deutschland-247%20Sender-DD0000?style=flat-square&labelColor=0B0E17">
 </p>
 
 <a href="https://paypal.me/oemer0881"><img align="right" src="assets/donate.svg" alt="YildizTV unterstützen über PayPal" width="400"></a>

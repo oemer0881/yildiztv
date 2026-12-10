@@ -41,6 +41,7 @@ Eine App, vier Sprachen, Fokus auf **türkische, russische und deutsche** Sender
 |---|---|
 | 🌍 **Länder als Ordner** | Türkei, Russland und Deutschland mit Flaggen, darunter Kategorien wie Nachrichten, Sport, Filme oder Musik |
 | ✅ **Nur Sender, die laufen** | Die Listen werden täglich automatisch geprüft, tote Sender fliegen raus. Auf dem Gerät kannst du zusätzlich mit „Sender prüfen“ testen, was in deinem Netz geht |
+| 📱 **Hochkant-Modus** | Läuft auch auf dem Handy: Kategorien als Leiste, Sender in Spalten, im Player nach oben oder unten wischen zum Senderwechsel |
 | ⏭ **Defekte Sender überspringen** | Läuft ein Sender nicht, probiert die App es noch einmal und springt dann selbst zum nächsten |
 | 😴 **Einschlaf-Timer** | 15 Minuten bis 2 Stunden, danach stoppt die Wiedergabe von allein |
 | 👁 **Live-Vorschau** | Der markierte Sender läuft stumm in einem kleinen Fenster, bevor du ihn öffnest |
@@ -58,7 +59,7 @@ Eine App, vier Sprachen, Fokus auf **türkische, russische und deutsche** Sender
 2. Installation aus unbekannten Quellen erlauben.
 3. APK öffnen und installieren. Beim ersten Start läuft die Intro-Animation.
 
-Aktuelle Version: **2.6**. Alle Versionen stehen unter [Releases](https://github.com/oemer0881/yildiztv/releases), ältere bleiben erhalten. Die App meldet neue Versionen selbst.
+Aktuelle Version: **2.7**. Alle Versionen stehen unter [Releases](https://github.com/oemer0881/yildiztv/releases), ältere bleiben erhalten. Die App meldet neue Versionen selbst.
 
 > Hast du noch eine der alten Einzelversionen (YildizDETV, ENTV, TRTV oder RUTV)? Die App erkennt sie und bietet an, sie zu entfernen. Alles steckt jetzt in einer App.
 

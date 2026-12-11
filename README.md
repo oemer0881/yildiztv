@@ -4,11 +4,12 @@
 
 <a href="https://paypal.me/oemer0881"><img align="right" src="assets/donate.svg" alt="Spenden über PayPal" width="340"></a>
 
-**Fernsehen auf Türkisch, Russisch und Deutsch. Auf dem Fernseher und auf dem Handy.**
+**Fernsehen auf Türkisch, Russisch und Deutsch. Auf dem Fernseher, dem Handy und dem PC.**
 
 138 türkische, 302 russische und 244 deutsche Sender, jeden Tag geprüft. Kostenlos, ohne Konto, ohne Werbung in der App.
 
-<a href="https://github.com/oemer0881/yildiztv/releases/latest/download/YildizTV.apk"><img src="assets/download.svg" alt="YildizTV.apk herunterladen, Version 2.9" width="420"></a>
+<a href="https://github.com/oemer0881/yildiztv/releases/latest/download/YildizTV.apk"><img src="assets/download.svg" alt="YildizTV für Android herunterladen, Version 2.9" width="400"></a>
+<a href="https://github.com/oemer0881/yildiztv/releases/download/win-v1.0.0/YildizTV-Setup.exe"><img src="assets/download_win.svg" alt="YildizTV für Windows herunterladen, Version 1.0.0" width="400"></a>
 
 <br clear="right">
 
@@ -21,11 +22,33 @@
   <img src="assets/features.svg" alt="Funktionen" width="100%">
 </p>
 
+## Live-Zahlen
+
+| Liste | Geprüft | Läuft | Nur in manchen Regionen | Ausgefallen | Verfügbar |
+|---|--:|--:|--:|--:|:--|
+| **Türkei** | 188 | 125 | 13 | 50 | `███████░░░` 73 % |
+| **Russland** | 452 | 247 | 55 | 150 | `███████░░░` 67 % |
+| **Deutschland** | 284 | 202 | 42 | 40 | `█████████░` 86 % |
+| **Filme** | 738 | 533 | 69 | 136 | `████████░░` 82 % |
+| **Serien** | 462 | 408 | 13 | 41 | `█████████░` 91 % |
+
+**1707 Sender laufen gerade.** Zuletzt geprüft am 11.12.2026, 19:46 UTC. Die Tabelle aktualisiert sich nach jeder Prüfung.
+
 ## In drei Schritten
+
+**Android, Fire TV:**
 
 1. **Laden:** Button oben antippen oder auf dem Fernseher in der App *Downloader* den Link eingeben.
 2. **Erlauben:** Installation aus unbekannten Quellen zulassen.
 3. **Öffnen:** APK starten, installieren, fernsehen.
+
+**Windows:**
+
+1. **Laden:** Den Windows-Button oben antippen.
+2. **Starten:** `YildizTV-Setup.exe` öffnen und dem Installer folgen. Eine Verknüpfung auf dem Desktop wird angelegt.
+3. **Fernsehen:** Die Listen lädt die App beim Start selbst. Mit Esc geht es zurück, mit F in den Vollbildmodus, mit den Pfeiltasten zum nächsten Sender.
+
+Der Windows-Installer ist noch nicht signiert. Windows zeigt deshalb beim ersten Start „Der Computer wurde durch Windows geschützt“. Dort auf „Weitere Informationen“ und dann „Trotzdem ausführen“ klicken.
 
 Alte Versionen bleiben unter [Releases](https://github.com/oemer0881/yildiztv/releases) erhalten. Neue Versionen meldet die App selbst. Die alten Einzelversionen (YildizDETV, YildizENTV, YildizTRTV, YildizRUTV) erkennt die App und bietet an, sie zu entfernen.
 
@@ -60,7 +83,7 @@ Aufklappen, was dich interessiert. Die Namen stammen direkt aus den Listen von h
 ## Bedienung
 
 <details>
-<summary><b>Fernbedienung und Handy</b></summary>
+<summary><b>Fernbedienung, Handy und Tastatur</b></summary>
 <br>
 
 | Taste | In der Liste | Im Vollbild |
@@ -72,6 +95,8 @@ Aufklappen, was dich interessiert. Die Namen stammen direkt aus den Listen von h
 | 0 bis 9 | | Zu Senderplatz springen |
 | Menü | | Favorit an oder aus |
 | Zurück | App beenden | Zurück zur Liste |
+
+Am PC: Esc zurück, ↑ ↓ Sender wechseln, F Vollbild, M Ton, S Favorit, Strg+F Suche.
 
 Auf dem Handy: im Vollbild nach oben oder unten wischen wechselt den Sender, antippen zeigt Infos, das Kreuz oben rechts schließt.
 

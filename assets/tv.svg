@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660">
+<defs><clipPath id="scr"><rect x="40" y="30" width="1120" height="560" rx="10"/></clipPath></defs>
+<rect x="20" y="14" width="1160" height="592" rx="22" fill="#08090C" stroke="#2A2D36" stroke-width="2"/>
+<path d="M470,606 h260 l20,34 h-300z" fill="#14161C" stroke="#2A2D36"/>
+<rect x="40" y="30" width="1120" height="560" rx="10" fill="#0D0E12"/>
+<g clip-path="url(#scr)">
+<polygon points="84.0,54.0 89.3,68.7 104.9,69.2 92.6,78.8 96.9,93.8 84.0,85.0 71.1,93.8 75.4,78.8 63.1,69.2 78.7,68.7" fill="#F2B705"/>
+<text x="116" y="88" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="32" font-weight="700" fill="#fff">Yildiz<tspan fill="#F2B705">TV</tspan></text>
+<text x="1050" y="86" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#B8C0DA" text-anchor="end">20:15</text>
+<rect x="660" y="56" width="62" height="40" rx="10" fill="#3B3210" stroke="#F2B705" stroke-width="2"/>
+<text x="691.0" y="83" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="18" font-weight="600" fill="#fff" text-anchor="middle">TV</text>
+<rect x="742" y="56" width="104" height="40" rx="10" fill="#1A1D24" />
+<text x="794.0" y="83" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="18" font-weight="600" fill="#fff" text-anchor="middle">Filme</text>
+<rect x="848" y="56" width="118" height="40" rx="10" fill="#1A1D24" />
+<text x="907.0" y="83" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="18" font-weight="600" fill="#fff" text-anchor="middle">Serien</text>
+<rect x="60" y="120" width="250" height="450" rx="12" fill="#12141A" stroke="#23262E"/>
+<text x="72" y="162" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" fill="#fff">Alle</text>
+<text x="288" y="162" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" fill="#8A93AD" text-anchor="end">683</text>
+<text x="72" y="212" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" fill="#fff">Zuletzt</text>
+<text x="72" y="262" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" fill="#fff">Favoriten</text>
+<rect x="70" y="284" width="230" height="42" rx="8" fill="#3B3210" stroke="#F2B705" stroke-width="2"/>
+<rect x="82" y="295" width="28" height="20" rx="2" fill="#E30A17"/><circle cx="92" cy="305" r="5" fill="#fff"/><circle cx="93.8" cy="305" r="4" fill="#E30A17"/>
+<text x="118" y="312" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" fill="#fff">Türkei</text>
+<text x="288" y="312" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" fill="#8A93AD" text-anchor="end">137</text>
+<text x="88" y="364" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" fill="#fff">Nachrichten</text>
+<text x="288" y="364" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" fill="#8A93AD" text-anchor="end">18</text>
+<text x="88" y="414" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" fill="#fff">Sport</text>
+<text x="288" y="414" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" fill="#8A93AD" text-anchor="end">8</text>
+<rect x="82" y="447" width="28" height="7" fill="#fff"/><rect x="82" y="454" width="28" height="7" fill="#0039A6"/><rect x="82" y="461" width="28" height="6" fill="#D52B1E"/>
+<text x="118" y="464" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" fill="#fff">Russland</text>
+<text x="288" y="464" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" fill="#8A93AD" text-anchor="end">301</text>
+<rect x="82" y="497" width="28" height="7" fill="#000"/><rect x="82" y="504" width="28" height="7" fill="#DD0000"/><rect x="82" y="511" width="28" height="6" fill="#FFCE00"/>
+<text x="118" y="514" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" fill="#fff">Deutschland</text>
+<text x="288" y="514" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" fill="#8A93AD" text-anchor="end">234</text>
+<rect x="340" y="130" width="180" height="170" rx="10" fill="#16181F" stroke="#262A33"/>
+<rect x="352" y="142" width="156" height="92" rx="8" fill="#EEF1F6"/>
+<text x="430.0" y="204" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="44" font-weight="800" fill="#E30A17" text-anchor="middle">H</text>
+<text x="354" y="264" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" font-weight="600" fill="#fff">Haber</text>
+<text x="354" y="286" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" fill="#8A93AD">1080p</text>
+<rect x="540" y="130" width="180" height="170" rx="10" fill="#16181F" stroke="#262A33"/>
+<rect x="552" y="142" width="156" height="92" rx="8" fill="#EEF1F6"/>
+<text x="630.0" y="204" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="44" font-weight="800" fill="#0039A6" text-anchor="middle">С</text>
+<text x="554" y="264" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" font-weight="600" fill="#fff">Спорт</text>
+<text x="554" y="286" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" fill="#8A93AD">1080p</text>
+<rect x="740" y="130" width="180" height="170" rx="10" fill="#16181F" stroke="#262A33"/>
+<rect x="752" y="142" width="156" height="92" rx="8" fill="#EEF1F6"/>
+<text x="830.0" y="204" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="44" font-weight="800" fill="#DD0000" text-anchor="middle">N</text>
+<text x="754" y="264" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" font-weight="600" fill="#fff">Nachrichten</text>
+<text x="754" y="286" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" fill="#8A93AD">1080p</text>
+<rect x="940" y="130" width="180" height="170" rx="10" fill="#16181F" stroke="#262A33"/>
+<rect x="952" y="142" width="156" height="92" rx="8" fill="#EEF1F6"/>
+<text x="1030.0" y="204" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="44" font-weight="800" fill="#F2B705" text-anchor="middle">M</text>
+<text x="954" y="264" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" font-weight="600" fill="#fff">Müzik</text>
+<text x="954" y="286" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" fill="#8A93AD">1080p</text>
+<rect x="340" y="326" width="180" height="170" rx="10" fill="#16181F" stroke="#262A33"/>
+<rect x="352" y="338" width="156" height="92" rx="8" fill="#EEF1F6"/>
+<text x="430.0" y="400" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="44" font-weight="800" fill="#0039A6" text-anchor="middle">К</text>
+<text x="354" y="460" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" font-weight="600" fill="#fff">Кино</text>
+<text x="354" y="482" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" fill="#8A93AD">1080p</text>
+<rect x="540" y="326" width="180" height="170" rx="10" fill="#16181F" stroke="#262A33"/>
+<rect x="552" y="338" width="156" height="92" rx="8" fill="#EEF1F6"/>
+<text x="630.0" y="400" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="44" font-weight="800" fill="#2E9E6B" text-anchor="middle">K</text>
+<text x="554" y="460" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" font-weight="600" fill="#fff">Kinder</text>
+<text x="554" y="482" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" fill="#8A93AD">1080p</text>
+<rect x="740" y="326" width="180" height="170" rx="10" fill="#16181F" stroke="#262A33"/>
+<rect x="752" y="338" width="156" height="92" rx="8" fill="#EEF1F6"/>
+<text x="830.0" y="400" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="44" font-weight="800" fill="#7A5CFA" text-anchor="middle">D</text>
+<text x="754" y="460" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" font-weight="600" fill="#fff">Dokus</text>
+<text x="754" y="482" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" fill="#8A93AD">1080p</text>
+<rect x="940" y="326" width="180" height="170" rx="10" fill="#16181F" stroke="#262A33"/>
+<rect x="952" y="338" width="156" height="92" rx="8" fill="#EEF1F6"/>
+<text x="1030.0" y="400" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="44" font-weight="800" fill="#DD0000" text-anchor="middle">S</text>
+<text x="954" y="460" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" font-weight="600" fill="#fff">Sport</text>
+<text x="954" y="482" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" fill="#8A93AD">1080p</text>
+<rect width="188" height="178" rx="13" fill="none" stroke="#F2B705" stroke-width="3.5"><animate attributeName="x" values="336;336;536;536;736;736;936;936;936;936;736;736;536;536;336;336;336" keyTimes="0.0000;0.1000;0.1250;0.2250;0.2500;0.3500;0.3750;0.4750;0.5000;0.6000;0.6250;0.7250;0.7500;0.8500;0.8750;0.9750;1.0000" dur="14s" repeatCount="indefinite"/><animate attributeName="y" values="126;126;126;126;126;126;126;126;322;322;322;322;322;322;322;322;126" keyTimes="0.0000;0.1000;0.1250;0.2250;0.2500;0.3500;0.3750;0.4750;0.5000;0.6000;0.6250;0.7250;0.7500;0.8500;0.8750;0.9750;1.0000" dur="14s" repeatCount="indefinite"/></rect>
+</g>
+</svg>

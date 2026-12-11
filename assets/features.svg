@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" width="1200" height="470">
+<rect width="1200" height="470" rx="14" fill="#0D0E12"/><rect x=".5" y=".5" width="1199" height="469" rx="13.5" fill="none" stroke="#262A33"/>
+<g opacity="0" transform="translate(12 44)">
+  <animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.00s" fill="freeze"/>
+  <animateTransform attributeName="transform" type="translate" values="12 44;12 30" dur="0.7s" begin="0.00s" fill="freeze" calcMode="spline" keySplines="0.2 0 0.2 1"/>
+  <rect width="276" height="200" rx="12" fill="#14161C" stroke="#2A2D36"/>
+  <rect width="276" height="200" rx="12" fill="none" stroke="#F2B705" stroke-width="2" opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.0001;0.0200;0.1050;0.1250;1.0000" dur="16s" begin="1.5s" repeatCount="indefinite"/>
+  </rect>
+  <g transform="translate(46 48)" fill="none" stroke="#F2B705" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M-14,-9 h10 l4,5 h14 v18 h-28z"/></g>
+  <text x="24" y="104" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">Länder als Ordner</text>
+  <text x="24" y="128" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" fill="#9AA0AD">Türkei, Russland und</text><text x="24" y="152" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" fill="#9AA0AD">Deutschland, jeweils mit</text><text x="24" y="176" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" fill="#9AA0AD">Kategorien</text>
+</g>
+<g opacity="0" transform="translate(312 44)">
+  <animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.15s" fill="freeze"/>
+  <animateTransform attributeName="transform" type="translate" values="312 44;312 30" dur="0.7s" begin="0.15s" fill="freeze" calcMode="spline" keySplines="0.2 0 0.2 1"/>
+  <rect width="276" height="200" rx="12" fill="#14161C" stroke="#2A2D36"/>
+  <rect width="276" height="200" rx="12" fill="none" stroke="#F2B705" stroke-width="2" opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.1250;0.1450;0.2300;0.2500;1.0000" dur="16s" begin="1.5s" repeatCount="indefinite"/>
+  </rect>
+  <g transform="translate(46 48)" fill="none" stroke="#F2B705" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle r="14"/><path d="M-6,0 l5,5 l9,-10"/></g>
+  <text x="24" y="104" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">Geprüfte Sender</text>
+  <text x="24" y="128" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" fill="#9AA0AD">Jeden Tag automatisch</text><text x="24" y="152" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" fill="#9AA0AD">getestet, nur Laufendes bleibt</text>
+</g>
+<g opacity="0" transform="translate(612 44)">
+  <animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.30s" fill="freeze"/>
+  <animateTransform attributeName="transform" type="translate" values="612 44;612 30" dur="0.7s" begin="0.30s" fill="freeze" calcMode="spline" keySplines="0.2 0 0.2 1"/>
+  <rect width="276" height="200" rx="12" fill="#14161C" stroke="#2A2D36"/>
+  <rect width="276" height="200" rx="12" fill="none" stroke="#F2B705" stroke-width="2" opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.2500;0.2700;0.3550;0.3750;1.0000" dur="16s" begin="1.5s" repeatCount="indefinite"/>
+  </rect>
+  <g transform="translate(46 48)" fill="none" stroke="#F2B705" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M-12,-10 l12,10 l-12,10z M2,-10 l12,10 l-12,10z"/></g>
+  <text x="24" y="104" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">Springt weiter</text>
+  <text x="24" y="128" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" fill="#9AA0AD">Läuft ein Sender nicht, geht</text><text x="24" y="152" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" fill="#9AA0AD">es zum nächsten</text>
+</g>
+<g opacity="0" transform="translate(912 44)">
+  <animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.45s" fill="freeze"/>
+  <animateTransform attributeName="transform" type="translate" values="912 44;912 30" dur="0.7s" begin="0.45s" fill="freeze" calcMode="spline" keySplines="0.2 0 0.2 1"/>
+  <rect width="276" height="200" rx="12" fill="#14161C" stroke="#2A2D36"/>
+  <rect width="276" height="200" rx="12" fill="none" stroke="#F2B705" stroke-width="2" opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.3750;0.3950;0.4800;0.5000;1.0000" dur="16s" begin="1.5s" repeatCount="indefinite"/>
+  </rect>
+  <g transform="translate(46 48)" fill="none" stroke="#F2B705" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="-15" y="-11" width="30" height="20" rx="3"/><path d="M-6,14 h12"/></g>
+  <text x="24" y="104" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">Fernseher und Handy</text>
+  <text x="24" y="128" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" fill="#9AA0AD">Mit Fernbedienung, auf dem</text><text x="24" y="152" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" fill="#9AA0AD">Handy auch hochkant</text>
+</g>
+<g opacity="0" transform="translate(12 268)">
+  <animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.60s" fill="freeze"/>
+  <animateTransform attributeName="transform" type="translate" values="12 268;12 254" dur="0.7s" begin="0.60s" fill="freeze" calcMode="spline" keySplines="0.2 0 0.2 1"/>
+  <rect width="276" height="200" rx="12" fill="#14161C" stroke="#2A2D36"/>
+  <rect width="276" height="200" rx="12" fill="none" stroke="#F2B705" stroke-width="2" opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.5000;0.5200;0.6050;0.6250;1.0000" dur="16s" begin="1.5s" repeatCount="indefinite"/>
+  </rect>
+  <g transform="translate(46 48)" fill="none" stroke="#F2B705" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="-14" y="-12" width="28" height="24" rx="3"/><path d="M-14,-4 h28 M-14,4 h28 M-5,-12 v24 M5,-12 v24"/></g>
+  <text x="24" y="104" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">Filme und Serien</text>
+  <text x="24" y="128" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" fill="#9AA0AD">Eigene Bereiche neben dem</text><text x="24" y="152" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" fill="#9AA0AD">Fernsehen</text>
+</g>
+<g opacity="0" transform="translate(312 268)">
+  <animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.75s" fill="freeze"/>
+  <animateTransform attributeName="transform" type="translate" values="312 268;312 254" dur="0.7s" begin="0.75s" fill="freeze" calcMode="spline" keySplines="0.2 0 0.2 1"/>
+  <rect width="276" height="200" rx="12" fill="#14161C" stroke="#2A2D36"/>
+  <rect width="276" height="200" rx="12" fill="none" stroke="#F2B705" stroke-width="2" opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.6250;0.6450;0.7300;0.7500;1.0000" dur="16s" begin="1.5s" repeatCount="indefinite"/>
+  </rect>
+  <g transform="translate(46 48)" fill="none" stroke="#F2B705" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle r="14"/><path d="M0,-7 v7 l6,4"/></g>
+  <text x="24" y="104" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">Favoriten und Timer</text>
+  <text x="24" y="128" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" fill="#9AA0AD">Lange OK merkt sich einen</text><text x="24" y="152" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" fill="#9AA0AD">Sender, Einschlaf-Timer</text><text x="24" y="176" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" fill="#9AA0AD">inklusive</text>
+</g>
+<g opacity="0" transform="translate(612 268)">
+  <animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.90s" fill="freeze"/>
+  <animateTransform attributeName="transform" type="translate" values="612 268;612 254" dur="0.7s" begin="0.90s" fill="freeze" calcMode="spline" keySplines="0.2 0 0.2 1"/>
+  <rect width="276" height="200" rx="12" fill="#14161C" stroke="#2A2D36"/>
+  <rect width="276" height="200" rx="12" fill="none" stroke="#F2B705" stroke-width="2" opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.7500;0.7700;0.8550;0.8750;1.0000" dur="16s" begin="1.5s" repeatCount="indefinite"/>
+  </rect>
+  <g transform="translate(46 48)" fill="none" stroke="#F2B705" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle r="14"/><ellipse rx="6" ry="14"/><path d="M-14,0 h28"/></g>
+  <text x="24" y="104" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">Vier Sprachen</text>
+  <text x="24" y="128" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" fill="#9AA0AD">Deutsch, English, Türkçe,</text><text x="24" y="152" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" fill="#9AA0AD">Русский</text>
+</g>
+<g opacity="0" transform="translate(912 268)">
+  <animate attributeName="opacity" values="0;1" dur="0.6s" begin="1.05s" fill="freeze"/>
+  <animateTransform attributeName="transform" type="translate" values="912 268;912 254" dur="0.7s" begin="1.05s" fill="freeze" calcMode="spline" keySplines="0.2 0 0.2 1"/>
+  <rect width="276" height="200" rx="12" fill="#14161C" stroke="#2A2D36"/>
+  <rect width="276" height="200" rx="12" fill="none" stroke="#F2B705" stroke-width="2" opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.8750;0.8950;0.9800;1.0000;1.0000" dur="16s" begin="1.5s" repeatCount="indefinite"/>
+  </rect>
+  <g transform="translate(46 48)" fill="none" stroke="#F2B705" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M-3,5 a7,7 0 0 1 0,-10 l5,-5 a7,7 0 0 1 10,10 l-3,3 M3,-5 a7,7 0 0 1 0,10 l-5,5 a7,7 0 0 1 -10,-10 l3,-3"/></g>
+  <text x="24" y="104" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">Eigene Listen</text>
+  <text x="24" y="128" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" fill="#9AA0AD">M3U-Link oder Xtream-Login</text><text x="24" y="152" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" fill="#9AA0AD">eintragen</text>
+</g>
+</svg>

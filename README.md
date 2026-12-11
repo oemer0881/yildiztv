@@ -7,7 +7,7 @@
 **YildizTV** ist eine TV-App für Android TV, Fire TV und Android-Handys. Sie zeigt türkische, russische und deutsche Sender in einer Liste, die sich mit der Fernbedienung bedienen lässt. Die App ist kostenlos.
 
 **[YildizTV.apk herunterladen](https://github.com/oemer0881/yildiztv/releases/latest/download/YildizTV.apk)**
-Aktuelle Version: 2.8
+Aktuelle Version: 2.9
 
 <br clear="right">
 

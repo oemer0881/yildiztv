@@ -1,9 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 236" width="440" height="236"><g transform="translate(0,16)">
-  <rect width="440" height="220" rx="12" fill="#14161C"/>
-  <rect x=".5" y=".5" width="439" height="219" rx="11.5" fill="none" stroke="#2A2D36"/>
-  <text x="28" y="58" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#FFFFFF">Gefällt dir die App?</text>
-  <text x="28" y="92" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="16" fill="#9AA0AD">Sie ist kostenlos und bleibt es auch.</text>
-  <text x="28" y="116" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="16" fill="#9AA0AD">Eine Spende ist freiwillig.</text>
-  <rect x="28" y="140" width="250" height="48" rx="8" fill="#F2B705"/>
-  <text x="153" y="171" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#14161C" text-anchor="middle">paypal.me/oemer0881</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 236" width="440" height="236">
+  <defs>
+    <linearGradient id="gl" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="90" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#fff" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-100 0;-100 0;300 0;300 0" keyTimes="0;.5;.8;1" dur="5s" begin="1.2s" repeatCount="indefinite"/>
+    </linearGradient>
+    <clipPath id="bc"><rect x="28" y="156" width="250" height="48" rx="8"/></clipPath>
+  </defs>
+  <g transform="translate(0 16)" opacity="0">
+    <animate attributeName="opacity" values="0;1" dur="0.7s" begin="0.2s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" values="0 26;0 16" dur="0.8s" begin="0.2s" fill="freeze" calcMode="spline" keySplines="0.2 0 0.2 1" additive="replace"/>
+    <rect width="440" height="220" rx="12" fill="#14161C"/>
+    <rect x=".5" y=".5" width="439" height="219" rx="11.5" fill="none" stroke="#2A2D36"/>
+    <text x="28" y="58" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#FFFFFF">Gefällt dir die App?</text>
+    <text x="28" y="92" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="16" fill="#9AA0AD">Sie ist kostenlos und bleibt es auch.</text>
+    <text x="28" y="116" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="16" fill="#9AA0AD">Eine Spende ist freiwillig.</text>
+    <g transform="translate(0 -16)">
+      <rect x="28" y="156" width="250" height="48" rx="8" fill="#F2B705"/>
+      <g clip-path="url(#bc)"><rect x="0" y="156" width="440" height="48" fill="url(#gl)"/></g>
+      <text x="153" y="187" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#14161C" text-anchor="middle">paypal.me/oemer0881</text>
+    </g>
+  </g>
+</svg>

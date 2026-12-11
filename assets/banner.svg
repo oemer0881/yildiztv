@@ -1,7 +1,41 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280">
+  <defs>
+    <linearGradient id="sheen" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="160" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#fff" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-200 0;-200 0;760 0;760 0" keyTimes="0;.55;.85;1" dur="7s" begin="1.8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="halo"><stop offset="0" stop-color="#F2B705" stop-opacity=".22"/><stop offset="1" stop-color="#F2B705" stop-opacity="0"/></radialGradient>
+  </defs>
   <rect width="1200" height="280" rx="14" fill="#0D0E12"/>
   <rect x=".5" y=".5" width="1199" height="279" rx="13.5" fill="none" stroke="#262A33"/>
-  <polygon points="150.0,54.0 170.0,112.5 231.8,113.4 182.3,150.5 200.5,209.6 150.0,174.0 99.5,209.6 117.7,150.5 68.2,113.4 130.0,112.5" fill="#F2B705"/>
-  <text x="285" y="158" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="104" font-weight="700" fill="#FFFFFF" letter-spacing="-2">Yildiz<tspan fill="#F2B705">TV</tspan></text>
-  <text x="289" y="206" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="30" fill="#9AA0AD">TV-App für Android TV, Fire TV und Android</text>
+  <circle cx="150" cy="140" r="130" fill="url(#halo)" opacity="0">
+    <animate attributeName="opacity" values="0;1" dur="1.2s" begin="0.5s" fill="freeze"/>
+    <animate attributeName="r" values="120;136;120" dur="5s" begin="1.7s" repeatCount="indefinite"/>
+  </circle>
+  <g transform="translate(150 140)">
+    <g>
+      <animateTransform attributeName="transform" type="scale" values="0;1.12;1" keyTimes="0;.7;1" dur="0.9s" begin="0.1s" fill="freeze" calcMode="spline" keySplines="0.2 0 0.2 1;0.2 0 0.2 1"/>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="-70;0" dur="0.9s" begin="0.1s" fill="freeze" calcMode="spline" keySplines="0.2 0 0.2 1"/>
+        <g>
+          <animateTransform attributeName="transform" type="scale" values="1;1.05;1" dur="4.5s" begin="1.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+          <polygon points="0.0,-86.0 20.0,-27.5 81.8,-26.6 32.3,10.5 50.5,69.6 0.0,34.0 -50.5,69.6 -32.3,10.5 -81.8,-26.6 -20.0,-27.5" fill="#F2B705"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1" dur="0.7s" begin="0.55s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" values="-26 0;0 0" dur="0.9s" begin="0.55s" fill="freeze" calcMode="spline" keySplines="0.2 0 0.2 1"/>
+    <text x="285" y="158" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="104" font-weight="700" fill="#FFFFFF" letter-spacing="-2">Yildiz<tspan fill="#F2B705">TV</tspan></text>
+    <text x="285" y="158" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="104" font-weight="700" fill="url(#sheen)" letter-spacing="-2">YildizTV</text>
+  </g>
+  <text x="289" y="206" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="30" fill="#9AA0AD" opacity="0">TV-App für Android TV, Fire TV und Android
+    <animate attributeName="opacity" values="0;1" dur="0.8s" begin="1.05s" fill="freeze"/>
+  </text>
+  <line x1="289" y1="232" x2="689" y2="232" stroke="#F2B705" stroke-width="3" stroke-linecap="round" stroke-dasharray="400" stroke-dashoffset="400">
+    <animate attributeName="stroke-dashoffset" values="400;0" dur="1s" begin="1.3s" fill="freeze" calcMode="spline" keySplines="0.2 0 0.2 1" keyTimes="0;1"/>
+  </line>
 </svg>

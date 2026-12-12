@@ -10,11 +10,8 @@
     <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="3.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
     <rect x="4" y="4" width="512" height="92" rx="14" fill="#F2B705"/>
     <g clip-path="url(#c)"><rect x="0" y="0" width="520" height="100" fill="url(#sh)"/></g>
-    <g transform="translate(48 50)" fill="none" stroke="#14161C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M0,-20 V12 M-14,-1 L0,13 L14,-1"/>
-      <path d="M-18,24 H18"/>
-    </g>
-    <text x="92" y="48" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="32" font-weight="700" fill="#14161C">Für Windows</text>
-    <text x="93" y="74" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="18" fill="#14161C" fill-opacity=".72">Installer · Windows 10 und 11 · Version 1.0.0</text>
+    <g transform="translate(48 50)" fill="#14161C"><path d="M-22,-16 L-2,-19 V-2 H-22z M2,-19.6 L22,-23 V-2 H2z M-22,2 H-2 V19 L-22,16z M2,2 H22 V23 L2,19.6z"/></g>
+    <text x="92" y="48" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="32" font-weight="700" fill="#14161C">Windows</text>
+    <text x="93" y="74" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="18" fill="#14161C" fill-opacity=".72">Installer · Version 3.0 · kostenlos</text>
   </g>
 </svg>

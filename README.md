@@ -8,8 +8,8 @@
 
 138 türkische, 302 russische und 244 deutsche Sender, jeden Tag geprüft. Kostenlos, ohne Konto, ohne Werbung in der App.
 
-<a href="https://github.com/oemer0881/yildiztv/releases/latest/download/YildizTV.apk"><img src="assets/download.svg" alt="YildizTV für Android herunterladen, Version 3.0" width="400"></a>
-<a href="https://github.com/oemer0881/yildiztv/releases/latest/download/YildizTV-Setup.exe"><img src="assets/download_win.svg" alt="YildizTV für Windows herunterladen, Version 3.0" width="400"></a>
+<a href="https://github.com/oemer0881/yildiztv/releases/latest/download/YildizTV.apk"><img src="assets/download.svg" alt="YildizTV für Android herunterladen, Version 3.1" width="400"></a>
+<a href="https://github.com/oemer0881/yildiztv/releases/latest/download/YildizTV-Setup.exe"><img src="assets/download_win.svg" alt="YildizTV für Windows herunterladen, Version 3.1" width="400"></a>
 
 <br clear="right">
 

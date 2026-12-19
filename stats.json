@@ -1,0 +1,49 @@
+{
+ "updated": "2026-12-19T09:22:46Z",
+ "lists": {
+  "popular": {
+   "total": 374,
+   "ok": 253,
+   "geo": 57,
+   "dead": 64,
+   "kept": 135
+  },
+  "uhd": {
+   "total": 10,
+   "ok": 6,
+   "geo": 3,
+   "dead": 1,
+   "kept": 9
+  },
+  "tr": {
+   "total": 171,
+   "ok": 150,
+   "geo": 13,
+   "dead": 8
+  },
+  "ru": {
+   "total": 453,
+   "ok": 221,
+   "geo": 55,
+   "dead": 177
+  },
+  "de": {
+   "total": 284,
+   "ok": 200,
+   "geo": 41,
+   "dead": 43
+  },
+  "movies": {
+   "total": 778,
+   "ok": 564,
+   "geo": 65,
+   "dead": 149
+  },
+  "series": {
+   "total": 474,
+   "ok": 422,
+   "geo": 13,
+   "dead": 39
+  }
+ }
+}
